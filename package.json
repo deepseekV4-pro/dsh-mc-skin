@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-mc-skin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH Minecraft 皮肤：把网页界面换成方块像素风（泥土/草方块配色、像素边框、MC 字体阴影）",
+  "icon": "./icon.svg",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "icon.svg", "locale/*.json"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  },
+  "license": "MIT"
+}

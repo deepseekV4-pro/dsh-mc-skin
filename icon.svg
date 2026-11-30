@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" shape-rendering="crispEdges">
+  <!-- 草方块：草皮 + 泥土 + 像素噪点 -->
+  <rect width="64" height="64" fill="#7a5433"/>
+  <g fill="#6a4527">
+    <rect x="8" y="24" width="8" height="8"/><rect x="32" y="32" width="8" height="8"/>
+    <rect x="48" y="24" width="8" height="8"/><rect x="16" y="40" width="8" height="8"/>
+    <rect x="40" y="48" width="8" height="8"/><rect x="8" y="48" width="8" height="8"/>
+  </g>
+  <g fill="#8d6440">
+    <rect x="24" y="24" width="8" height="8"/><rect x="48" y="40" width="8" height="8"/>
+    <rect x="24" y="48" width="8" height="8"/><rect x="56" y="32" width="8" height="8"/>
+  </g>
+  <rect x="0" y="0" width="64" height="24" fill="#5aa02c"/>
+  <g fill="#6fbf3a">
+    <rect x="8" y="0" width="8" height="8"/><rect x="32" y="8" width="8" height="8"/>
+    <rect x="48" y="0" width="8" height="8"/><rect x="16" y="16" width="8" height="8"/>
+    <rect x="40" y="8" width="8" height="8"/>
+  </g>
+  <g fill="#3f7a1f">
+    <rect x="0" y="16" width="8" height="8"/><rect x="24" y="0" width="8" height="8"/>
+    <rect x="56" y="8" width="8" height="8"/><rect x="48" y="16" width="8" height="8"/>
+  </g>
+  <!-- 侧面暗边 -->
+  <rect x="0" y="0" width="4" height="64" fill="#000" opacity=".18"/>
+  <rect x="60" y="0" width="4" height="64" fill="#fff" opacity=".12"/>
+  <rect x="0" y="60" width="64" height="4" fill="#000" opacity=".22"/>
+</svg>

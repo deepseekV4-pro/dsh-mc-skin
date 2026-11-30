@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-mc-skin
+      name: '@local/dsh-mc-skin'
